@@ -1,0 +1,652 @@
+<!DOCTYPE html>
+
+<html class="scroll-smooth" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Arunraj V — I Build Things</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600;700&amp;family=JetBrains+Mono:wght@400;500&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script>
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            surface: {
+              DEFAULT: "#0C0C0C",
+              raised: "#141414",
+              card: "#181818",
+              subtle: "#202020",
+              border: "#262626",
+              borderSubtle: "#1C1C1C"
+            },
+            lime: {
+              DEFAULT: "#C7FF3D",
+              hover: "#B6EC31",
+              dim: "rgba(199, 255, 61, 0.12)"
+            },
+            content: {
+              high: "#F4F4F1",
+              med: "#A3A39E",
+              muted: "#666661"
+            }
+          },
+          fontFamily: {
+            sans: ["Geist", "-apple-system", "BlinkMacSystemFont", "sans-serif"],
+            mono: ["JetBrains Mono", "monospace"]
+          }
+        }
+      }
+    }
+  </script>
+<style>
+    ::selection {
+      background-color: #C7FF3D;
+      color: #0C0C0C;
+    }
+    ::-webkit-scrollbar {
+      width: 6px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #0C0C0C;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #242424;
+      border-radius: 3px;
+    }
+    ::-webkit-scrollbar-thumb:hover {
+      background: #333333;
+    }
+  </style>
+</head>
+<body class="bg-surface text-content-high font-sans antialiased selection:bg-lime selection:text-surface min-h-screen">
+<!-- TOP MINIMAL NAVIGATION -->
+<header class="fixed top-0 left-0 right-0 z-50 bg-[#0C0C0C]/90 backdrop-blur-md border-b border-surface-border">
+<div class="max-w-6xl mx-auto px-6 h-14 flex items-center justify-between">
+<a class="font-semibold tracking-tight text-sm text-content-high hover:text-lime transition-colors" href="#">
+        ARUNRAJ V
+      </a>
+<nav class="flex items-center gap-6 sm:gap-8 text-xs font-mono text-content-med">
+<a class="hover:text-content-high transition-colors" href="#work">Work</a>
+<a class="hover:text-content-high transition-colors" href="#about">About</a>
+<a class="hover:text-content-high transition-colors" href="#notes">Notes</a>
+<a class="hover:text-lime transition-colors" href="https://github.com" rel="noreferrer" target="_blank">GitHub ↗</a>
+<a class="hover:text-content-high transition-colors" href="#">Resume ↗</a>
+</nav>
+</div>
+</header>
+<main class="pt-24 max-w-6xl mx-auto px-6 space-y-24 sm:space-y-32">
+<!-- 01 // HERO SECTION -->
+<section class="pt-8 pb-4 sm:pt-14 space-y-8">
+<div class="space-y-4 max-w-4xl">
+<h1 class="text-4xl sm:text-6xl md:text-7xl font-bold tracking-tight text-content-high leading-[1.05]">
+          I BUILD THINGS.
+        </h1>
+<p class="text-lg sm:text-2xl font-normal text-content-med leading-relaxed">
+          AI, software, computer vision, and whatever interesting problem I'm trying to solve next.
+        </p>
+</div>
+<p class="text-sm sm:text-base text-content-muted font-mono max-w-2xl leading-relaxed">
+        Computer Engineering student building real projects from idea to working system.
+      </p>
+<div class="flex flex-wrap items-center gap-4 pt-2">
+<a class="inline-flex items-center gap-2 px-5 py-2.5 rounded bg-lime text-surface font-semibold text-xs font-mono uppercase tracking-wider hover:bg-lime-hover transition-all" href="#work">
+<span>See My Work</span>
+<span>→</span>
+</a>
+<a class="inline-flex items-center gap-2 px-5 py-2.5 rounded bg-surface-raised border border-surface-border text-content-high font-medium text-xs font-mono uppercase tracking-wider hover:border-lime/60 hover:text-lime transition-all" href="#about">
+<span>About Me</span>
+<span>→</span>
+</a>
+<div class="flex items-center gap-4 text-xs font-mono text-content-muted pl-2">
+<a class="hover:text-content-high transition-colors" href="https://github.com" rel="noreferrer" target="_blank">GitHub ↗</a>
+<span>·</span>
+<a class="hover:text-content-high transition-colors" href="https://linkedin.com" rel="noreferrer" target="_blank">LinkedIn ↗</a>
+<span>·</span>
+<a class="hover:text-content-high transition-colors" href="#">Resume (PDF) ↗</a>
+</div>
+</div>
+</section>
+<!-- 02 // CURRENTLY BUILDING -->
+<section class="p-6 rounded-lg bg-surface-raised border border-surface-border space-y-4">
+<div class="flex items-center justify-between pb-3 border-b border-surface-border">
+<div class="flex items-center gap-2 text-xs font-mono uppercase tracking-widest text-lime">
+<span class="w-1.5 h-1.5 rounded-full bg-lime animate-pulse"></span>
+          Currently Building
+        </div>
+<span class="text-xs font-mono text-content-muted">From the workbench</span>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6 pt-1">
+<div class="space-y-1.5">
+<div class="text-sm font-semibold text-content-high">ROADSense</div>
+<p class="text-xs sm:text-sm text-content-med leading-relaxed">
+            Improving road detection accuracy and building out the end-to-end intelligence workflow with local LLMs and public tender registries.
+          </p>
+<div class="text-[11px] font-mono text-content-muted pt-1">YOLO · FastAPI · Ollama · PostGIS</div>
+</div>
+<div class="space-y-1.5">
+<div class="text-sm font-semibold text-content-high">LUVIFY</div>
+<p class="text-xs sm:text-sm text-content-med leading-relaxed">
+            Experimenting with conversational website generation—generating structured component trees instead of unpredictable raw text blocks.
+          </p>
+<div class="text-[11px] font-mono text-content-muted pt-1">Flutter · LLM APIs · Component Schema</div>
+</div>
+</div>
+</section>
+<!-- 03 // A LITTLE ABOUT ME (INTRO) -->
+<section class="border-t border-surface-border pt-16 space-y-6">
+<span class="text-xs font-mono uppercase tracking-widest text-lime">A Little About Me</span>
+<div class="max-w-3xl space-y-4 text-base sm:text-lg text-content-med leading-relaxed">
+<p class="text-content-high font-medium">
+          I'm Arunraj, a Computer Engineering student interested in AI engineering, software systems and building useful things.
+        </p>
+<p>
+          I enjoy taking an idea from a rough concept to a working prototype — including the model, backend, interface, deployment and all the problems that appear along the way.
+        </p>
+</div>
+</section>
+<!-- 04 // FEATURED WORK: THINGS I'VE BUILT -->
+<section class="border-t border-surface-border pt-16 space-y-16" id="work">
+<div class="space-y-2">
+<span class="text-xs font-mono uppercase tracking-widest text-lime">Things I've Built</span>
+<h2 class="text-3xl sm:text-4xl font-bold tracking-tight text-content-high">
+          Selected Projects
+        </h2>
+<p class="text-sm sm:text-base text-content-muted">
+          A few projects I've spent way too much time making work.
+        </p>
+</div>
+<!-- PROJECT 01: ROADSENSE (DEEP DIVE STORY) -->
+<article class="p-6 sm:p-10 rounded-xl bg-surface-card border border-surface-border space-y-10">
+<!-- Header -->
+<div class="space-y-3">
+<div class="flex items-center gap-3">
+<span class="text-lime font-mono font-bold text-sm">PROJECT 01</span>
+<span class="text-surface-border text-sm">/</span>
+<span class="text-xs font-mono text-content-muted uppercase tracking-wider">Computer Vision + Civic Intelligence</span>
+</div>
+<h3 class="text-2xl sm:text-4xl font-bold text-content-high tracking-tight">
+            ROADSense
+          </h3>
+<p class="text-lg text-lime font-medium">
+            "What if your phone could find potholes while you drive?"
+          </p>
+</div>
+<!-- The Story Narrative -->
+<div class="grid grid-cols-1 lg:grid-cols-2 gap-8 text-sm sm:text-base text-content-med leading-relaxed border-y border-surface-border py-8">
+<div class="space-y-6">
+<div class="space-y-2">
+<h4 class="text-xs font-mono uppercase tracking-wider text-content-high font-semibold">The Idea</h4>
+<p class="text-sm">
+                I wanted to see if an ordinary smartphone mounted in a vehicle could turn everyday commutes into automatic road inspections, catching road hazards without dedicated sensor vans.
+              </p>
+</div>
+<div class="space-y-2">
+<h4 class="text-xs font-mono uppercase tracking-wider text-content-high font-semibold">The First Problem: Location</h4>
+<p class="text-sm">
+                A bounding box around a pothole on a video feed is useless if you don't know where it actually is on Earth. Every detection had to be precisely synced with vehicle GPS telemetry and timestamped.
+              </p>
+</div>
+<div class="space-y-2">
+<h4 class="text-xs font-mono uppercase tracking-wider text-content-high font-semibold">The Second Problem: Deduplication</h4>
+<p class="text-sm">
+                At 30 frames per second, a car crawling over one pothole flags it dozens of times. I had to write distance clustering logic so fifty detections within a five-meter radius collapse into a single confirmed issue.
+              </p>
+</div>
+</div>
+<div class="space-y-6">
+<div class="space-y-2">
+<h4 class="text-xs font-mono uppercase tracking-wider text-lime font-semibold">The Interesting Part: Finding Who is Responsible</h4>
+<p class="text-sm">
+                Finding potholes is helpful, but roads don't fix themselves. The neatest part of the pipeline takes coordinates, passes them to a local Qwen model running via Ollama to generate targeted municipality search queries, and queries SearXNG to fetch public contractor and tender records associated with that road stretch.
+              </p>
+</div>
+<div class="space-y-2">
+<h4 class="text-xs font-mono uppercase tracking-wider text-content-high font-semibold">Honest Reflection</h4>
+<p class="text-sm text-content-muted">
+                What broke: Camera glare at sunset gave false positives on shadows, and GPS drift in dense areas misaligned coordinates. I'm currently tuning dynamic confidence thresholds and frame skips.
+              </p>
+</div>
+</div>
+</div>
+<!-- System Architecture Flows -->
+<div class="space-y-6">
+<div class="space-y-2">
+<div class="text-xs font-mono uppercase tracking-wider text-content-muted">Detection Pipeline Flow</div>
+<div class="p-4 rounded bg-surface-raised border border-surface-border text-xs font-mono text-content-med flex flex-wrap items-center gap-2">
+<span class="text-content-high px-2 py-1 bg-surface-card rounded border border-surface-border">PHONE CAMERA</span>
+<span class="text-lime">→</span>
+<span class="text-content-high px-2 py-1 bg-surface-card rounded border border-surface-border">YOLO DETECTION</span>
+<span class="text-lime">→</span>
+<span class="text-content-high px-2 py-1 bg-surface-card rounded border border-surface-border">GPS LOCATION</span>
+<span class="text-lime">→</span>
+<span class="text-content-high px-2 py-1 bg-surface-card rounded border border-surface-border">BACKEND</span>
+<span class="text-lime">→</span>
+<span class="text-content-high px-2 py-1 bg-surface-card rounded border border-surface-border">DEDUPLICATION</span>
+<span class="text-lime">→</span>
+<span class="text-content-high px-2 py-1 bg-surface-card rounded border border-surface-border">PUBLIC MAP</span>
+</div>
+</div>
+<div class="space-y-2">
+<div class="text-xs font-mono uppercase tracking-wider text-content-muted">Contractor Discovery Workflow</div>
+<div class="p-4 rounded bg-surface-raised border border-surface-border text-xs font-mono text-content-med flex flex-wrap items-center gap-2">
+<span class="text-content-high px-2 py-1 bg-surface-card rounded border border-surface-border">COORDINATES</span>
+<span class="text-lime">→</span>
+<span class="text-lime px-2 py-1 bg-surface-card rounded border border-surface-border">LOCAL QWEN (OLLAMA)</span>
+<span class="text-lime">→</span>
+<span class="text-content-high px-2 py-1 bg-surface-card rounded border border-surface-border">SEARCH QUERY</span>
+<span class="text-lime">→</span>
+<span class="text-content-high px-2 py-1 bg-surface-card rounded border border-surface-border">SEARXNG</span>
+<span class="text-lime">→</span>
+<span class="text-content-high px-2 py-1 bg-surface-card rounded border border-surface-border">CONTRACTOR INFO</span>
+</div>
+</div>
+</div>
+<!-- Real Visual Evidence Preview -->
+<div class="grid grid-cols-1 md:grid-cols-2 gap-4 pt-2">
+<!-- Detection preview -->
+<div class="relative rounded-lg overflow-hidden border border-surface-border bg-black aspect-video flex items-center justify-center">
+<div class="absolute inset-0 bg-cover bg-center filter brightness-90" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDSRn6kZMaBQSN4cmBisGNhKJtllJUEUXXd9qTUheXakFmo8pYaPboLq7AJHxkILeNTZo20jKRrVHBq9ro7LkBSZ1-rl6MkgxxwLfb8NQN9fTSWP0e19MkL54qfYThIoL0yc4RK--gzIzh7htEEgGlun6OsovhORtxZeUxwCzlcAio4L7JMs0Xk0G0FA-S_QoPZLrSD8e2blYyyToLdZC9j6yD4AKoMQ2KNYH8QRln_')"></div>
+<div class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-black/40"></div>
+<!-- Real visual bbox tag -->
+<div class="absolute top-[42%] left-[32%] w-36 h-20 border-2 border-lime rounded-xs bg-lime/10 p-1 flex flex-col justify-between">
+<span class="text-[9px] font-mono bg-lime text-surface px-1 py-0.5 font-bold self-start leading-none">pothole</span>
+<span class="text-[9px] font-mono text-white/90 bg-black/80 px-1 py-0.5 self-end">10.85°N, 76.27°E</span>
+</div>
+<div class="absolute bottom-3 left-3 right-3 flex justify-between text-[11px] font-mono text-content-med">
+<span>Detection Feed</span>
+<span>Vehicle Dash Mount</span>
+</div>
+</div>
+<!-- Map & Tender Discovery Card -->
+<div class="p-5 rounded-lg bg-surface-raised border border-surface-border flex flex-col justify-between space-y-4">
+<div class="space-y-3">
+<div class="flex items-center justify-between text-xs font-mono text-content-muted">
+<span>Public Map &amp; Tender Sync</span>
+<span class="text-lime">Kerala / PWD Registry</span>
+</div>
+<div class="space-y-2 text-xs font-mono">
+<div class="p-2.5 rounded bg-surface-card border border-surface-border">
+<div class="text-content-muted text-[10px]">CLUSTER #104</div>
+<div class="text-content-high font-medium">NH-544 Mile 12.4 (3 duplicate pings resolved)</div>
+</div>
+<div class="p-2.5 rounded bg-surface-card border border-surface-border">
+<div class="text-content-muted text-[10px]">SEARXNG CONTRACTOR RESOLUTION</div>
+<div class="text-content-high font-medium">Ward 14 Road Maintenance Contract · 2023-24</div>
+</div>
+</div>
+</div>
+<div class="text-xs text-content-muted">
+              Built using: YOLO, Python, FastAPI, Ollama, Qwen 2.5, SearXNG, Docker.
+            </div>
+</div>
+</div>
+</article>
+<!-- PROJECT 02: LUVIFY -->
+<article class="p-6 sm:p-10 rounded-xl bg-surface-card border border-surface-border space-y-8">
+<div class="space-y-3">
+<div class="flex items-center gap-3">
+<span class="text-lime font-mono font-bold text-sm">PROJECT 02</span>
+<span class="text-surface-border text-sm">/</span>
+<span class="text-xs font-mono text-content-muted uppercase tracking-wider">Conversational Tooling</span>
+</div>
+<h3 class="text-2xl sm:text-3xl font-bold text-content-high tracking-tight">
+            LUVIFY
+          </h3>
+<p class="text-base sm:text-lg text-lime font-medium">
+            "Tell it what you want. It builds the website."
+          </p>
+</div>
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+<div class="lg:col-span-6 space-y-4 text-sm sm:text-base text-content-med leading-relaxed">
+<p>
+              A conversational website builder turning natural language requirements into working web layouts. Rather than having an LLM spit out arbitrary unverified HTML that breaks easily, it translates user conversation into verified UI component schemas.
+            </p>
+<p class="text-sm">
+              The user discusses what they need, the system clarifies details, generates preview components, and allows targeted section iterations through chat.
+            </p>
+<div class="pt-2 text-xs font-mono text-content-muted flex items-center gap-2">
+<span class="text-content-high">Stack:</span> Flutter, Firebase, AI APIs, REST.
+            </div>
+</div>
+<div class="lg:col-span-6 space-y-3">
+<!-- Pipeline Flow -->
+<div class="p-3.5 rounded bg-surface-raised border border-surface-border text-xs font-mono text-content-med flex flex-wrap items-center gap-2">
+<span class="text-content-high px-2 py-0.5 bg-surface-card rounded border border-surface-border">CLIENT IDEA</span>
+<span>→</span>
+<span class="text-content-high px-2 py-0.5 bg-surface-card rounded border border-surface-border">CONVERSATION</span>
+<span>→</span>
+<span class="text-lime px-2 py-0.5 bg-surface-card rounded border border-surface-border">AI GENERATION</span>
+<span>→</span>
+<span class="text-content-high px-2 py-0.5 bg-surface-card rounded border border-surface-border">WEBSITE</span>
+<span>→</span>
+<span class="text-content-high px-2 py-0.5 bg-surface-card rounded border border-surface-border">ITERATION</span>
+</div>
+<!-- Interface preview frame -->
+<div class="p-4 rounded-lg bg-surface-raised border border-surface-border font-mono text-xs space-y-3">
+<div class="text-[11px] text-content-muted border-b border-surface-border pb-2 flex justify-between">
+<span>Luvify Builder Preview</span>
+<span class="text-lime">Active session</span>
+</div>
+<div class="space-y-2 font-sans">
+<div class="p-2.5 rounded bg-surface-card border border-surface-border text-xs text-content-med">
+<span class="text-[10px] font-mono text-content-muted block mb-1">PROMPT</span>
+                  "Make a clean landing page for a boutique coffee roastery in Kochi."
+                </div>
+<div class="p-2.5 rounded bg-surface-subtle border border-surface-border text-xs text-content-high">
+<span class="text-[10px] font-mono text-lime block mb-1">GENERATED COMPONENT TREE</span>
+                  Header (Nav + Cart) · Hero (Single Origin Showcase) · Roast Selector Grid
+                </div>
+</div>
+</div>
+</div>
+</div>
+</article>
+<!-- PROJECT 03 & 04 (TWO COLUMN CARDS) -->
+<div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+<!-- PROJECT 03: HOSTELPASS -->
+<article class="p-6 sm:p-8 rounded-xl bg-surface-card border border-surface-border flex flex-col justify-between space-y-6">
+<div class="space-y-4">
+<div class="flex items-center gap-3">
+<span class="text-lime font-mono font-bold text-sm">PROJECT 03</span>
+<span class="text-surface-border text-sm">/</span>
+<span class="text-xs font-mono text-content-muted uppercase tracking-wider">Campus Systems</span>
+</div>
+<h3 class="text-xl sm:text-2xl font-bold text-content-high tracking-tight">
+              HOSTELPASS
+            </h3>
+<p class="text-sm font-medium text-lime">
+              "Replacing hostel paperwork with software."
+            </p>
+<p class="text-sm text-content-med leading-relaxed">
+              A complete hostel management system built to end paper ledger logs across campus dormitories. Designed with separate, tailored workflows for Students, Wardens, and Administrators.
+            </p>
+<div class="space-y-1.5 pt-2 text-xs font-mono text-content-muted">
+<div>• Attendance logging &amp; digital gate-pass requests</div>
+<div>• Face verification on check-in</div>
+<div>• Geofenced campus boundaries</div>
+<div>• College institutional email authentication</div>
+</div>
+</div>
+<div class="pt-4 border-t border-surface-border text-xs font-mono text-content-muted">
+<span class="text-content-high">Stack:</span> Flutter, FastAPI, PostgreSQL
+          </div>
+</article>
+<!-- PROJECT 04: CHECKR -->
+<article class="p-6 sm:p-8 rounded-xl bg-surface-card border border-surface-border flex flex-col justify-between space-y-6">
+<div class="space-y-4">
+<div class="flex items-center gap-3">
+<span class="text-lime font-mono font-bold text-sm">PROJECT 04</span>
+<span class="text-surface-border text-sm">/</span>
+<span class="text-xs font-mono text-content-muted uppercase tracking-wider">Vision Experiment</span>
+</div>
+<h3 class="text-xl sm:text-2xl font-bold text-content-high tracking-tight">
+              CHECKR
+            </h3>
+<p class="text-sm font-medium text-lime">
+              "Exploring what happens when exam evaluation meets AI."
+            </p>
+<p class="text-sm text-content-med leading-relaxed">
+              A practical prototype testing whether computer vision and multimodal models can speed up the repetitive, tedious parts of grading written physical examination papers.
+            </p>
+<div class="space-y-1.5 pt-2 text-xs font-mono text-content-muted">
+<div>• OpenCV for sheet alignment &amp; handwriting bounding</div>
+<div>• Gemini Vision for rubric-guided semantic evaluation</div>
+<div>• Strict teacher override control — built as a prototype tool</div>
+</div>
+</div>
+<div class="pt-4 border-t border-surface-border text-xs font-mono text-content-muted">
+<span class="text-content-high">Stack:</span> Python, OpenCV, Gemini Vision
+          </div>
+</article>
+</div>
+</section>
+<!-- 05 // WHAT I WORK WITH (CLEAN STACK, NO BARS) -->
+<section class="border-t border-surface-border pt-16 space-y-10">
+<div class="space-y-2">
+<span class="text-xs font-mono uppercase tracking-widest text-lime">Stack &amp; Tools</span>
+<h2 class="text-2xl sm:text-3xl font-bold tracking-tight text-content-high">
+          What I Work With
+        </h2>
+<p class="text-sm text-content-muted">
+          Tools, frameworks, and libraries I use to build real things.
+        </p>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-6">
+<!-- AI / ML -->
+<div class="p-5 rounded-lg bg-surface-card border border-surface-border space-y-3">
+<div class="text-xs font-mono font-semibold text-lime uppercase tracking-wider">AI / ML</div>
+<ul class="text-xs font-mono text-content-med space-y-2">
+<li>YOLO</li>
+<li>Ollama</li>
+<li>Qwen</li>
+<li>Gemini</li>
+<li>LLM APIs</li>
+</ul>
+</div>
+<!-- Backend -->
+<div class="p-5 rounded-lg bg-surface-card border border-surface-border space-y-3">
+<div class="text-xs font-mono font-semibold text-lime uppercase tracking-wider">Backend</div>
+<ul class="text-xs font-mono text-content-med space-y-2">
+<li>Python</li>
+<li>FastAPI</li>
+<li>Firebase</li>
+<li>PostgreSQL</li>
+<li>REST APIs</li>
+</ul>
+</div>
+<!-- Applications -->
+<div class="p-5 rounded-lg bg-surface-card border border-surface-border space-y-3">
+<div class="text-xs font-mono font-semibold text-lime uppercase tracking-wider">Applications</div>
+<ul class="text-xs font-mono text-content-med space-y-2">
+<li>Flutter</li>
+<li>Android</li>
+<li>Web</li>
+<li>Tailwind CSS</li>
+</ul>
+</div>
+<!-- Infrastructure -->
+<div class="p-5 rounded-lg bg-surface-card border border-surface-border space-y-3">
+<div class="text-xs font-mono font-semibold text-lime uppercase tracking-wider">Infrastructure</div>
+<ul class="text-xs font-mono text-content-med space-y-2">
+<li>Docker</li>
+<li>Linux</li>
+<li>Nginx</li>
+<li>Tailscale</li>
+<li>Cloudflare</li>
+</ul>
+</div>
+<!-- Development -->
+<div class="p-5 rounded-lg bg-surface-card border border-surface-border space-y-3">
+<div class="text-xs font-mono font-semibold text-lime uppercase tracking-wider">Development</div>
+<ul class="text-xs font-mono text-content-med space-y-2">
+<li>Git</li>
+<li>GitHub</li>
+<li>SearXNG</li>
+<li>Postman</li>
+<li>Bash Scripting</li>
+</ul>
+</div>
+</div>
+</section>
+<!-- 06 // I LEARN BY BUILDING (PROCESS) -->
+<section class="border-t border-surface-border pt-16 space-y-8">
+<div class="space-y-2">
+<span class="text-xs font-mono uppercase tracking-widest text-lime">Philosophy</span>
+<h2 class="text-2xl sm:text-3xl font-bold tracking-tight text-content-high">
+          I Learn by Building.
+        </h2>
+<p class="text-sm sm:text-base text-content-med">
+          I usually understand something best after trying to make it work.
+        </p>
+</div>
+<!-- Flow visual -->
+<div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-3">
+<div class="p-4 rounded-lg bg-surface-card border border-surface-border space-y-1">
+<div class="text-[10px] font-mono text-lime font-bold">01</div>
+<div class="text-sm font-semibold text-content-high">IDEA</div>
+<p class="text-xs text-content-muted">Start with an interesting question or itch.</p>
+</div>
+<div class="p-4 rounded-lg bg-surface-card border border-surface-border space-y-1">
+<div class="text-[10px] font-mono text-lime font-bold">02</div>
+<div class="text-sm font-semibold text-content-high">BUILD A VERSION</div>
+<p class="text-xs text-content-muted">Get a rough first pass running fast.</p>
+</div>
+<div class="p-4 rounded-lg bg-surface-card border border-surface-border space-y-1">
+<div class="text-[10px] font-mono text-lime font-bold">03</div>
+<div class="text-sm font-semibold text-content-high">BREAK IT</div>
+<p class="text-xs text-content-muted">Put it in messy real-world conditions.</p>
+</div>
+<div class="p-4 rounded-lg bg-surface-card border border-surface-border space-y-1">
+<div class="text-[10px] font-mono text-lime font-bold">04</div>
+<div class="text-sm font-semibold text-content-high">FIGURE OUT WHY</div>
+<p class="text-xs text-content-muted">Dig down to the actual failure mode.</p>
+</div>
+<div class="p-4 rounded-lg bg-surface-card border border-surface-border space-y-1">
+<div class="text-[10px] font-mono text-lime font-bold">05</div>
+<div class="text-sm font-semibold text-content-high">FIX IT</div>
+<p class="text-xs text-content-muted">Rethink the parts that couldn't hold up.</p>
+</div>
+<div class="p-4 rounded-lg bg-surface-card border border-surface-border space-y-1">
+<div class="text-[10px] font-mono text-lime font-bold">06</div>
+<div class="text-sm font-semibold text-content-high">SHIP IT</div>
+<p class="text-xs text-content-muted">Package, deploy and share the work.</p>
+</div>
+</div>
+</section>
+<!-- 07 // ABOUT & ACHIEVEMENTS -->
+<section class="border-t border-surface-border pt-16 space-y-12" id="about">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-12">
+<div class="lg:col-span-7 space-y-6">
+<span class="text-xs font-mono uppercase tracking-widest text-lime">Background</span>
+<h2 class="text-2xl sm:text-4xl font-bold tracking-tight text-content-high">
+            Arunraj V
+          </h2>
+<div class="space-y-4 text-sm sm:text-base text-content-med leading-relaxed">
+<p>
+              I'm Arun. I'm a Computer Engineering student based in India. I spend my time exploring applied AI, writing software, and testing ideas on actual hardware rather than just running canned notebook demos.
+            </p>
+<p>
+              I care a lot about whether systems work when things go wrong—handling camera blur, spotty connectivity, and hardware constraints. When I'm not writing code, I'm maintaining self-hosted lab setups via Tailscale, exploring small open-weight LLMs, and hacking on projects.
+            </p>
+</div>
+</div>
+<div class="lg:col-span-5 space-y-4">
+<span class="text-xs font-mono uppercase tracking-widest text-content-muted">Education &amp; Community</span>
+<div class="space-y-3">
+<div class="p-4 rounded-lg bg-surface-card border border-surface-border flex items-start justify-between">
+<div>
+<div class="text-sm font-semibold text-content-high">Diploma in Computer Engineering</div>
+<div class="text-xs text-content-muted">Core systems &amp; computing foundations</div>
+</div>
+<span class="text-xs font-mono text-lime font-medium">9.08 CGPA</span>
+</div>
+<div class="p-4 rounded-lg bg-surface-card border border-surface-border flex items-start justify-between">
+<div>
+<div class="text-sm font-semibold text-content-high">B.Tech Computer Engineering</div>
+<div class="text-xs text-content-muted">Undergraduate coursework &amp; applied AI</div>
+</div>
+<span class="text-xs font-mono text-content-muted">Current</span>
+</div>
+<div class="p-4 rounded-lg bg-surface-card border border-surface-border flex items-start justify-between">
+<div>
+<div class="text-sm font-semibold text-content-high">IEEE Computer Society</div>
+<div class="text-xs text-content-muted">Student Branch leadership &amp; dev hackathons</div>
+</div>
+<span class="text-xs font-mono text-content-muted">Lead</span>
+</div>
+<div class="p-4 rounded-lg bg-surface-card border border-surface-border flex items-start justify-between">
+<div>
+<div class="text-sm font-semibold text-content-high">National Service Scheme (NSS)</div>
+<div class="text-xs text-content-muted">Volunteer leader in campus initiatives</div>
+</div>
+<span class="text-xs font-mono text-content-muted">Volunteer</span>
+</div>
+<div class="p-4 rounded-lg bg-surface-card border border-surface-border flex items-start justify-between">
+<div>
+<div class="text-sm font-semibold text-content-high">Regional Hackathons</div>
+<div class="text-xs text-content-muted">Participant and winner across developer tracks</div>
+</div>
+<span class="text-xs font-mono text-lime">Finalist</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- 08 // TECHNICAL WRITING & NOTES -->
+<section class="border-t border-surface-border pt-16 space-y-8" id="notes">
+<div class="flex items-end justify-between">
+<div class="space-y-1">
+<span class="text-xs font-mono uppercase tracking-widest text-lime">Writing</span>
+<h2 class="text-2xl sm:text-3xl font-bold tracking-tight text-content-high">
+            Notes &amp; Experiments
+          </h2>
+</div>
+<span class="text-xs font-mono text-content-muted">Writing soon</span>
+</div>
+<div class="divide-y divide-surface-border border-y border-surface-border">
+<div class="py-5 flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+<div>
+<div class="text-sm sm:text-base font-medium text-content-high">Building RoadSense with YOLO</div>
+<div class="text-xs text-content-muted">Handling road vibration, motion blur, and spatial deduplication on GPS pings.</div>
+</div>
+<span class="text-xs font-mono text-content-muted shrink-0">In progress</span>
+</div>
+<div class="py-5 flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+<div>
+<div class="text-sm sm:text-base font-medium text-content-high">Running Local LLMs on a Home Server</div>
+<div class="text-xs text-content-muted">Deploying quantized Qwen via Ollama with Tailscale remote mesh access.</div>
+</div>
+<span class="text-xs font-mono text-content-muted shrink-0">In progress</span>
+</div>
+<div class="py-5 flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+<div>
+<div class="text-sm sm:text-base font-medium text-content-high">Using Qwen + SearXNG for Web Research</div>
+<div class="text-xs text-content-muted">Connecting local models to privacy-focused meta-search for automated data extraction.</div>
+</div>
+<span class="text-xs font-mono text-content-muted shrink-0">In progress</span>
+</div>
+</div>
+</section>
+<!-- 09 // CONTACT SECTION -->
+<section class="border-t border-surface-border pt-16 pb-20 space-y-8" id="contact">
+<div class="max-w-2xl space-y-4">
+<span class="text-xs font-mono uppercase tracking-widest text-lime">Get In Touch</span>
+<h2 class="text-3xl sm:text-5xl font-bold tracking-tight text-content-high">
+          GOT SOMETHING WORTH BUILDING?
+        </h2>
+<p class="text-base sm:text-lg text-content-med leading-relaxed">
+          I'm always interested in interesting problems, ambitious ideas and opportunities to build.
+        </p>
+</div>
+<div class="flex flex-wrap items-center gap-4 pt-2">
+<a class="inline-flex items-center gap-2 px-6 py-3 rounded bg-lime text-surface font-semibold text-xs font-mono uppercase tracking-wider hover:bg-lime-hover transition-all" href="mailto:contact@arunraj.dev">
+<span>Get In Touch</span>
+<span>→</span>
+</a>
+<a class="px-5 py-3 rounded bg-surface-card border border-surface-border text-content-high text-xs font-mono uppercase tracking-wider hover:border-lime/60 hover:text-lime transition-all" href="https://github.com" rel="noreferrer" target="_blank">
+          GitHub →
+        </a>
+<a class="px-5 py-3 rounded bg-surface-card border border-surface-border text-content-high text-xs font-mono uppercase tracking-wider hover:border-lime/60 hover:text-lime transition-all" href="https://linkedin.com" rel="noreferrer" target="_blank">
+          LinkedIn →
+        </a>
+</div>
+</section>
+</main>
+<!-- FOOTER -->
+<footer class="border-t border-surface-border py-10 text-xs font-mono text-content-muted">
+<div class="max-w-6xl mx-auto px-6 flex flex-col sm:flex-row items-center justify-between gap-4">
+<div class="flex items-center gap-2">
+<span class="text-content-high font-semibold">ARUNRAJ V</span>
+<span>·</span>
+<span>COMPUTER ENGINEERING &amp; AI</span>
+</div>
+<div>
+        © 2026 Arunraj V. Built with precision.
+      </div>
+</div>
+</footer>
+</body></html>
